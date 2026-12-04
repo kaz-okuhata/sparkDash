@@ -282,7 +282,9 @@
     "nothingMore": "Nothing more to confirm.",
     "readStillDelete": "I have read this and still want to delete {{target}}.",
     "typePhrase": "Type {{phrase}} to delete {{target}} all the same",
-    "confirmPhrase": "delete anyway"
+    "confirmPhrase": "delete anyway",
+    "quietOtherWord": "other ",
+    "quietElseWord": "else "
   },
   "recovery": {
     "title": "Needs attention",
@@ -482,7 +484,9 @@
     "days_one": "{{count}} day",
     "days_other": "{{count}} days",
     "builtKept_one": "{{count}} built here is kept",
-    "builtKept_other": "{{count}} built here are kept"
+    "builtKept_other": "{{count}} built here are kept",
+    "itemImage": "image",
+    "itemContainer": "container"
   },
   "removeImages": {
     "badPassword": "The sudo password was not accepted. Check it and try again.",

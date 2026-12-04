@@ -1,0 +1,201 @@
+{
+  "toast": {
+    "copied_one": "{{count}} 件のイベントをコピーしました",
+    "copied_other": "{{count}} 件のイベントをコピーしました",
+    "copyBlocked": "コピーできませんでした（クリップボードがブロックされています）"
+  },
+  "tile": {
+    "eventsCount_one": "{{count}} 件のイベント",
+    "eventsCount_other": "{{count}} 件のイベント",
+    "events24h": "イベント（24 h）",
+    "errors24h": "エラー（24 h）",
+    "warnings24h": "警告（24 h）",
+    "problems": "問題のある Spark",
+    "mostActive": "最もアクティブな Spark",
+    "none": "なし",
+    "noEventsYet": "イベントはまだありません",
+    "in7d": "7 d で {{count}} 件"
+  },
+  "newbar_one": "新しいイベント {{count}} 件、先頭へ移動",
+  "newbar_other": "新しいイベント {{count}} 件、先頭へ移動",
+  "clear": {
+    "older7d": "7日より前",
+    "older7dAsk": "7日より前のイベントを削除しますか？",
+    "older24h": "24時間より前",
+    "older24hAsk": "24時間より前のイベントを削除しますか？",
+    "everything": "すべて",
+    "everythingAsk": "アクティビティ履歴をすべて削除しますか？",
+    "cancel": "キャンセル",
+    "delete": "削除",
+    "deleting": "削除中…",
+    "irreversible": "この操作は元に戻せません。",
+    "nothing": "削除するものはありません",
+    "failed": "削除できませんでした",
+    "deleted_one": "{{count}} 件のイベントを削除しました",
+    "deleted_other": "{{count}} 件のイベントを削除しました"
+  },
+  "severity": {
+    "errors": "エラー",
+    "warnings": "警告",
+    "success": "成功",
+    "info": "情報",
+    "error": "エラー",
+    "warn": "警告"
+  },
+  "range": {
+    "h24": "24 h",
+    "d7": "7 d",
+    "all": "すべて"
+  },
+  "updated": {
+    "connecting": "接続中",
+    "justNow": "たった今",
+    "secondsAgo": "{{count}} 秒前",
+    "minutesAgo": "{{count}} 分前"
+  },
+  "live": {
+    "failed": "更新に失敗しました。再試行中",
+    "paused": "一時停止中（タブ非表示）",
+    "live": "ライブ · {{updated}}"
+  },
+  "chart": {
+    "empty": "過去14日間のイベントはありません。",
+    "aria": "過去14日間の1日あたりのイベント数、合計 {{total}} 件",
+    "title": "1日あたりのイベント数",
+    "total": "合計",
+    "events": "件"
+  },
+  "more": {
+    "loadOlder": "さらに古いイベントを読み込む",
+    "loadError": "古いイベントを読み込めませんでした: {{message}}",
+    "end": "サーバーが保持している最も古いイベントまで到達しました。",
+    "filtersHint": "フィルターはこれまでに読み込まれたイベントに適用されます。"
+  },
+  "count": {
+    "filtered": "（絞り込み中）",
+    "showing": "読み込み済み {{total}} 件中 {{shown}} 件を表示"
+  },
+  "filters": {
+    "severityChipTitle": "{{severity}}のイベント",
+    "category": "カテゴリー",
+    "allCategories": "すべてのカテゴリー",
+    "spark": "Spark",
+    "allSparks": "すべての Spark",
+    "aria": "フィルター",
+    "severityAria": "重大度",
+    "rangeAria": "期間",
+    "searchPlaceholder": "メッセージ、Spark、種類を検索",
+    "searchAria": "イベントを検索",
+    "all": "すべて",
+    "fleetWide": "フリート全体（{{count}}）"
+  },
+  "error": {
+    "title": "アクティビティを読み込めませんでした",
+    "retry": "再試行"
+  },
+  "empty": {
+    "nothing": "まだ記録はありません",
+    "filtered": "フィルターに一致するイベントはありません",
+    "filteredHint": "期間を広げるか、フィルターを解除してください。",
+    "detail": "サーバーはフリートのイベントを発生時に記録します: Spark のオンライン／オフライン、GPU のサーマルスロットリング、Hermes のアップデート、ベンチマーク実行、シャットダウンと起動、LLM の起動と停止、Spark の追加と削除。"
+  },
+  "action": {
+    "resetFilters": "フィルターをリセット",
+    "copyText": "テキストとしてコピー",
+    "refresh": "更新"
+  },
+  "title": "アクティビティ",
+  "loading": "読み込み中…",
+  "skel": {
+    "loading": "アクティビティを読み込み中"
+  },
+  "header": {
+    "clearMenu": "履歴を消去…",
+    "summaryAria": "サマリー（クリックで絞り込み）",
+    "subtitle": "フリート全体で起きたすべての出来事です: 再起動、スロットリング、アップデート、ベンチマーク、電源操作、LLM の実行。サーバーは最新の 2,000 件のイベントを保持します。"
+  },
+  "day": {
+    "today": "今日",
+    "yesterday": "昨日"
+  },
+  "ago": {
+    "hours": "{{count}} 時間前",
+    "days": "{{count}} 日前"
+  },
+  "row": {
+    "openSpark": "{{name}} を開く",
+    "hideDetails": "詳細を非表示: {{label}}",
+    "showDetails": "詳細を表示: {{label}}"
+  },
+  "message": {
+    "throttleStarted": "{{name}} でサーマルスロットリングが開始されました{{temperature}}",
+    "throttleStopped": "{{name}} のサーマルスロットリングが終了しました{{temperature}}",
+    "temperature": "（{{temperature}}°C）"
+  },
+  "detail": {
+    "message": "メッセージ",
+    "time": "時刻",
+    "severity": "重大度",
+    "type": "種類",
+    "eventId": "イベント ID",
+    "spark": "Spark",
+    "category": "カテゴリー",
+    "data": "データ",
+    "copied": "コピーしました",
+    "copy": "コピー"
+  },
+  "category": {
+    "status": "ステータス（オンライン／オフライン）",
+    "thermal": "温度",
+    "health": "ヘルス",
+    "alerts": "アラート通知",
+    "hermes": "Hermes",
+    "bench": "ベンチマーク",
+    "power": "電源",
+    "llm": "LLM モデル",
+    "fleet": "フリートの変更",
+    "other": "その他"
+  },
+  "type": {
+    "sparkOnline": "オンライン",
+    "sparkOffline": "オフライン",
+    "sparkAdded": "Spark 追加",
+    "sparkRemoved": "Spark 削除",
+    "throttleThermal": "サーマルスロットル",
+    "throttleCleared": "スロットル解除",
+    "hermesAvailable": "Hermes のアップデートあり",
+    "hermesUpdated": "Hermes アップデート完了",
+    "hermesFailed": "Hermes アップデート失敗",
+    "xid": "Xid エラー",
+    "oom": "メモリ不足による強制終了",
+    "runningHot": "高温",
+    "lowPower": "低電力状態",
+    "lowMemory": "メモリ不足",
+    "concurrency": "多数のモデルをロード中",
+    "linkSpeed": "低速リンク",
+    "roceLink": "RoCE リンクダウン",
+    "roceLoss": "RoCE パケットロス",
+    "healthOk": "ヘルス正常",
+    "notifySent": "通知送信",
+    "notifyFailed": "通知失敗",
+    "shutdown": "シャットダウン",
+    "wake": "起動",
+    "benchDecode": "デコードベンチ",
+    "benchPrefill": "プリフィルベンチ",
+    "benchQuality": "品質ベンチ",
+    "llmStart": "LLM 起動",
+    "llmStop": "LLM 停止",
+    "llmAttach": "LLM アタッチ",
+    "benchFailed": "{{name}} 失敗",
+    "benchCancelled": "{{name}} キャンセル",
+    "llmAction": "{{action}} {{stage}}",
+    "event": "イベント"
+  },
+  "stage": {
+    "requested": "要求",
+    "completed": "完了",
+    "cancelled": "キャンセル",
+    "failed": "失敗",
+    "detached": "デタッチ"
+  }
+}

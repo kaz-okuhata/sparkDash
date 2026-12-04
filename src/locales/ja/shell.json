@@ -1,0 +1,169 @@
+{
+  "nav": {
+    "overview": "概要",
+    "tokens": "トークン合計",
+    "cost": "コスト比較",
+    "energy": "フリートのエネルギー",
+    "temps": "温度",
+    "activity": "アクティビティ",
+    "showcase": "ショーケース",
+    "kiosk": "キオスク",
+    "sparks": "Spark",
+    "stats": "統計",
+    "settings": "設定",
+    "benchmarks": "ベンチマーク",
+    "benchsTools": "ベンチマークとツール",
+    "storage": "ストレージ",
+    "storageManager": "ストレージマネージャー",
+    "fleet": "フリート",
+    "brandOverview": "sparkDash の概要",
+    "openSearch": "コマンドパレットを開く",
+    "showSidebar": "サイドバーを表示",
+    "showSidebarTitle": "サイドバーを表示（Ctrl+B）",
+    "apiKeys": "API キー",
+    "training": "トレーニング"
+  },
+  "sidebar": {
+    "sortable": "並べ替え可能",
+    "dragStart": "ドラッグ可能な項目 {{id}} を持ち上げました。",
+    "dragOver": "ドラッグ可能な項目 {{id}} をドロップ可能な領域 {{over}} の上に移動しました。",
+    "dragOutside": "ドラッグ可能な項目 {{id}} はドロップ可能な領域の上にありません。",
+    "dragEndOver": "ドラッグ可能な項目 {{id}} をドロップ可能な領域 {{over}} にドロップしました",
+    "dragEnd": "ドラッグ可能な項目 {{id}} をドロップしました。",
+    "dragCancel": "ドラッグをキャンセルしました。ドラッグ可能な項目 {{id}} をドロップしました。",
+    "fleetNavigation": "フリートのナビゲーション",
+    "hideSidebar": "サイドバーを非表示",
+    "hideSidebarTitle": "サイドバーを非表示（Ctrl+B）",
+    "jumpTo": "移動…",
+    "addSpark": "Spark または GPU ホストを追加",
+    "addSparkTitle": "Spark / GPU ホストを追加",
+    "noSparks": "Spark はまだありません。+ で追加してください。",
+    "workspace": "ワークスペース",
+    "kioskTitle": "フルスクリーンのウォールディスプレイ（Esc で戻る）",
+    "dragInstructions": "Enter を押すとこの Spark を開きます。並べ替えるには M を押し、矢印キーで移動してから、Enter でドロップ、Escape でキャンセルします。",
+    "dragTitle": "ドラッグして並べ替え（キーボード: M）。",
+    "live": "ライブ",
+    "livePoll": "ライブ · {{seconds}} s 間隔",
+    "reconnecting": "再接続中…",
+    "credit": "by Mia's AI Lab",
+    "website": "Mia's AI Lab ウェブサイト",
+    "github": "GitHub の sparkDash",
+    "x": "X の Mia's AI Lab"
+  },
+  "mobile": {
+    "primary": "メイン",
+    "chooseSpark": "Spark を選択",
+    "addSpark": "Spark / GPU ホストを追加"
+  },
+  "spark": {
+    "offline": "オフ",
+    "offlineTooltip": "オフライン",
+    "worker": "ワーカー",
+    "prefilling": "プリフィル中",
+    "decoding": "デコード中"
+  },
+  "bench": {
+    "decode": {
+      "label": "デコード",
+      "blurb": "同時実行数を増やしたときの生成速度（tokens/s）。"
+    },
+    "prefill": {
+      "label": "プリフィル",
+      "blurb": "コンテキストサイズごとのプロンプト処理速度と最初のトークンまでの時間。"
+    },
+    "quality": {
+      "label": "品質",
+      "blurb": "モデル、量子化、KV キャッシュ形式を比較するための、シード固定の品質テストスイート。"
+    },
+    "toolEval": {
+      "label": "Tool Eval Bench",
+      "blurb": "69 の決定的なシナリオ（選択、パラメーター、マルチステップ、安全性）にわたるツール呼び出しの品質。"
+    },
+    "qualityCompare": {
+      "label": "品質比較",
+      "blurb": "保存済みの任意の 2 つの品質テスト結果を、ユニットを問わず並べて比較。"
+    }
+  },
+  "palette": {
+    "dialogLabel": "コマンドパレット",
+    "placeholder": "Spark に移動、アクションを実行、設定を開く…",
+    "searchLabel": "コマンドを検索",
+    "escapeKey": "Esc",
+    "listLabel": "コマンド",
+    "noMatch": "「{{query}}」に一致するものはありません。",
+    "move": "↑↓ で移動",
+    "open": "↵ で開く",
+    "close": "Esc で閉じる"
+  },
+  "install": {
+    "dialogLabel": "sparkDash をインストール",
+    "title": "sparkDash をインストール",
+    "description": "ホーム画面に追加すると、フルスクリーンのアプリのようなダッシュボードとして使えます。",
+    "button": "インストール",
+    "dismiss": "閉じる",
+    "ios": {
+      "title": "iPhone に sparkDash をインストール",
+      "tapShare": "Safari で ",
+      "share": "共有",
+      "icon": " アイコン ",
+      "then": " をタップし、",
+      "addToHomeScreen": "ホーム画面に追加",
+      "period": " を選択してください。"
+    }
+  },
+  "theme": {
+    "title": "テーマ: {{theme}}",
+    "switchLabel": "テーマを切り替え（現在: {{theme}}）",
+    "white": "ホワイト",
+    "light": "ライト",
+    "dark": "ダーク",
+    "oled": "OLED"
+  },
+  "connection": {
+    "ageSeconds": "{{seconds}}秒",
+    "ageMinutes": "{{minutes}}分{{seconds}}秒",
+    "connecting": "ライブテレメトリに接続中…",
+    "staleWithAge": "テレメトリが古くなっています。最後の有効な更新は {{age}} 前です。",
+    "disconnectedWithAge": "ライブテレメトリが切断されました。{{age}} 前のデータを表示しています。",
+    "waitingForFirstUpdate": "ライブテレメトリが切断されています。最初の有効な更新を待機中…",
+    "dataError": "テレメトリデータのエラーです。",
+    "stale": "テレメトリが古くなっています。",
+    "disconnected": "ライブテレメトリが切断されています。"
+  },
+  "error": {
+    "dismiss": "閉じる",
+    "dismissLabel": "エラーを閉じる"
+  },
+  "openAccess": {
+    "label": "オープンアクセス",
+    "dialogLabel": "オープンアクセス",
+    "explanation": "このダッシュボードはトークンなしでネットワークからアクセスできるため、ネットワーク上の誰でも設定を変更できます。トークンを必須にするには、サーバーで SPARKDASH_TOKEN を設定してください。",
+    "dismiss": "今後表示しない"
+  },
+  "commands": {
+    "goTo": "移動",
+    "actions": "アクション",
+    "benchmarks": "ベンチマーク",
+    "page": "ページ",
+    "wallDisplay": "ウォールディスプレイ",
+    "online": "オンライン",
+    "offline": "オフライン",
+    "benchmark": "{{name}} ベンチマーク",
+    "add": "Spark または GPU ホストを追加",
+    "showcase": "{{name}} のショーケースを新しいウィンドウで開く",
+    "edit": "{{name}} を編集",
+    "theme": "テーマを切り替え",
+    "themeHint": "ホワイト · ライト · ダーク · OLED",
+    "sidebar": "サイドバーの表示／非表示",
+    "settings": "設定を開く",
+    "harness": "ハーネスセッションをセットアップ"
+  },
+  "app": {
+    "settingsError": "設定を読み込めませんでした: {{detail}}。再読み込みして再試行してください。",
+    "refreshError": "Spark を更新できませんでした: {{detail}}。以前のデータを表示したままにしています。",
+    "reorderError": "Spark の並び順を保存できませんでした: {{detail}}。以前の並び順に戻しました。",
+    "emptyTitle": "Spark が登録されていません",
+    "emptyDescription": "監視を開始するには DGX Spark または GPU ホストを追加してください。",
+    "addSpark": "Spark を追加"
+  }
+}

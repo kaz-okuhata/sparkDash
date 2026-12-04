@@ -407,7 +407,7 @@ export function QuickCleanupSheet({ presets, spark, data, days, now, peers: peer
               </label>
               {c.kind !== "build-cache" && count > 0 ? (
                 <button type="button" className="st-link st-quick-cat__more" aria-expanded={isOpen} aria-controls={listId} onClick={() => toggleExpanded(c.id)}>
-                  {isOpen ? t("quickCleanup.hideList", { }) : t("quickCleanup.showList", { count, item: c.kind === "images" ? "image" : "container" })}
+                  {isOpen ? t("quickCleanup.hideList", { }) : t("quickCleanup.showList", { count, item: c.kind === "images" ? t("quickCleanup.itemImage") : t("quickCleanup.itemContainer") })}
                 </button>
               ) : null}
               {isOpen ? (

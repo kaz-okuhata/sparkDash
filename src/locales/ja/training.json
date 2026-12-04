@@ -1,0 +1,39 @@
+{
+  "title": "トレーニング進捗",
+  "subtitle": "ワーカーが報告したステージ、カウンター、残り時間です。読み取り専用です。",
+  "loading": "進捗を読み込み中…",
+  "empty": "設定されたルートに進捗ドキュメントがありません。",
+  "disabled": "このサーバーではトレーニング進捗が無効になっています。",
+  "truncated": "スナップショットが収集上限に達したため、一部のドキュメントは表示されていません。",
+  "unknown": "不明",
+  "reportedAt": "{{time}} に報告",
+  "lastState": "最終報告: {{state}}",
+  "progress": "{{completed}} / {{total}}",
+  "reportedEta": "報告された残り時間: {{seconds}} s",
+  "errors": {
+    "load": "トレーニング進捗を読み込めませんでした。自動的に再試行します。",
+    "stale": "進捗を更新できませんでした。最後に受信した報告を古いデータとして表示しています。",
+    "configuration": "設定: {{error}}"
+  },
+  "unit": {
+    "unavailable": "収集不可",
+    "unsupported": "収集非対応",
+    "partial": "一部のみ収集"
+  },
+  "source": {
+    "live": "最新のワーカー報告",
+    "stale": "古い報告"
+  },
+  "groups": {
+    "data": "データ準備",
+    "training": "トレーニング",
+    "evaluation": "評価"
+  },
+  "states": {
+    "running": "実行中",
+    "waiting": "待機中",
+    "complete": "完了",
+    "stopped": "停止",
+    "failed": "失敗"
+  }
+}

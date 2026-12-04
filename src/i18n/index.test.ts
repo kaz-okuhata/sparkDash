@@ -41,6 +41,24 @@ describe("language preference", () => {
   });
 });
 
+describe("Japanese", () => {
+  it("recognizes Japanese tags and switches the page language", async () => {
+    for (const tag of ["ja", "ja-JP", "ja_JP"]) expect(normalizeLocale(tag)).toBe("ja");
+    await setLocale("ja");
+    expect(i18n.resolvedLanguage).toBe("ja");
+    expect(document.documentElement.lang).toBe("ja");
+    expect(i18n.t("language:japanese")).toBe("日本語");
+  });
+
+  it("fills storage sentence fragments with translated words, not English", async () => {
+    await setLocale("ja");
+    const quiet = i18n.t("storage:advice.quiet", { count: 2, other: i18n.t("storage:advice.quietOtherWord"), else: i18n.t("storage:advice.quietElseWord") });
+    expect(quiet).not.toMatch(/other|else/);
+    const showList = i18n.t("storage:quickCleanup.showList", { count: 3, item: i18n.t("storage:quickCleanup.itemContainer") });
+    expect(showList).toContain("コンテナ");
+  });
+});
+
 describe("English source and plain i18next formatting", () => {
   it("falls back to the English catalog when a Chinese entry is unavailable", async () => {
     i18n.addResourceBundle("en", "fixture", { greeting: "Hello, {{name}}", items_one: "{{count}} item", items_other: "{{count}} items" });

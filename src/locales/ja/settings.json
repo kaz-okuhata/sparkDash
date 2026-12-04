@@ -1,0 +1,268 @@
+{
+  "dialog": {
+    "title": "設定",
+    "close": "閉じる",
+    "loading": "読み込み中…",
+    "cancel": "キャンセル",
+    "save": "保存",
+    "saving": "保存中…"
+  },
+  "appearance": {
+    "title": "外観",
+    "help": "このデバイスに即座に適用され、このブラウザーに保存されます。",
+    "theme": "テーマ",
+    "white": "ホワイト",
+    "light": "ライト",
+    "dark": "ダーク",
+    "oled": "OLED"
+  },
+  "refresh": {
+    "title": "更新間隔",
+    "help": "各ユニットの GPU、CPU、メモリ、ネットワーク、LLM のメトリクスを取得する間隔と、ダッシュボードを更新する間隔です。リモートユニットは SSH 経由で取得するため、1s が最も負荷が高くなります。ストレージと死活監視はそれぞれ独自の、より長い間隔で確認します。",
+    "interval": "取得間隔",
+    "oneSecond": "1s",
+    "twoSeconds": "2s",
+    "fiveSeconds": "5s",
+    "tenSeconds": "10s"
+  },
+  "sessionAge": {
+    "title": "セッションの経過時間",
+    "help": "これより古いハーネスセッションを非表示にします。最も長い選択肢は14日で、無制限の値はありません。",
+    "hours": "{{count}}時間",
+    "days": "{{count}}日"
+  },
+  "harnessSessions": {
+    "title": "ハーネスセッション",
+    "help": "各マシン上の 1 つのヘルパーが OpenClaw、OpenCode、oh-my-pi、Hermes、DeepSeek Harness を一覧表示します。ダッシュボードが保存するのはヘルパーのアドレスとトークンのみです。",
+    "setup": "セットアップ"
+  },
+  "temperature": {
+    "title": "温度の単位",
+    "aria": "温度の単位"
+  },
+  "healthTemps": {
+    "title": "GPU 温度アラート",
+    "help": "最も高温の GPU が 1 つ目の値に達するとヘルスチェックが警告し、2 つ目の値で重大になります。値は表示単位にかかわらず °C です。アラート通知も同じしきい値を使用します。既定値は 85 と 90 で、警告は重大より低くする必要があります。",
+    "warn": "警告温度（°C）",
+    "reset": "既定値に戻す",
+    "critical": "重大温度（°C）"
+  },
+  "timeZone": {
+    "title": "タイムゾーン",
+    "help": "トークン、エネルギー、アクティビティのチャートにおける時・日の区切りとラベルに使用します。空欄の場合はこのブラウザー（{{timeZone}}）に従います。日別のトークン集計と月別のエネルギー合計は UTC のままです。",
+    "placeholder": "ブラウザーの既定",
+    "inputTitle": "空欄の場合はこのブラウザー（{{timeZone}}）に従います",
+    "useBrowser": "ブラウザーに合わせる",
+    "unknown": "不明なタイムゾーンです。Europe/Paris のように入力してください。"
+  },
+  "defaultLlmPort": {
+    "title": "既定の LLM ポート",
+    "help": "新しい Spark を追加するときにあらかじめ入力されます（1–65535）。"
+  },
+  "toggles": {
+    "hideOffline": {
+      "title": "オフラインの Spark を非表示",
+      "help": "概要でオフラインの Spark を自動的に非表示にします。"
+    },
+    "hideWorkers": {
+      "title": "ワーカーノードを非表示",
+      "help": "ワーカーロールの Spark を概要とサイドバーから除外します。直接の URL と一括の電源操作・Hermes 操作には引き続き含まれます。"
+    },
+    "overviewSearch": {
+      "title": "検索とステータスフィルターを表示",
+      "help": "概要の検索フィールドとステータスのドロップダウン（すべて / オンライン / オフライン / 問題あり）です。既定はオフです。"
+    },
+    "benchShareImage": {
+      "title": "ベンチマーク共有画像",
+      "help": "デコード／プリフィルの「結果をコピー」ボタンに、「テキストとしてコピー」／「画像としてコピー」（共有カード）を選べるキャレットが追加されます。オフにすると通常のテキストボタンのままになります。"
+    },
+    "vramBreakdown": {
+      "title": "VRAM の詳細内訳",
+      "help": "VRAM バーのメモリを LLM エンジン、システム、空きに分割し、使用率の高さではなく空きメモリの少なさに応じて黄色または赤になります。オフにすると単一の使用率バーになります。"
+    },
+    "prometheus": {
+      "title": "Prometheus メトリクス",
+      "help": "すべてのユニットのメトリクスを {{origin}}/metrics で Prometheus / Grafana がスクレイプできるように提供します。既定はオフです。"
+    },
+    "allowPlainSudoPassword": {
+      "title": "プレーン http での sudo パスワードを許可",
+      "help": "別のマシンからプレーン http でダッシュボードを開いたときに、ダッシュボード（ストレージマネージャー、GPU クロック上限）で sudo パスワードを入力できるようにします。この場合パスワードは暗号化されずにネットワークを通過するため、信頼できるネットワークでのみオンにしてください。既定はオフで、オフの場合パスワードは https または Spark 本体からのみ受け付けます。保存するとページが再読み込みされます。"
+    },
+    "intelVramSudo": {
+      "title": "sudo による Intel Arc VRAM 取得",
+      "help": "各ホストで sudo -n を使い、root 専用の debugfs から Intel Arc の正確な VRAM 使用量を読み取ります。既定はオフで、オフの場合 VRAM には PCI BAR のサイズが表示され、sudo で実行されるものはありません。"
+    },
+    "metricsHistory": {
+      "title": "メトリクス履歴",
+      "help": "ユニットごとに 1 分間隔で48時間分、15 分間隔で30日分の履歴（GPU、メモリの余裕、CPU、ネットワーク、LLM の tok/s と KV。ディスク上でユニットあたり最大約 1 MB）をサーバーに保存し、各ユニットのページの履歴パネルにチャートを表示します。既定はオフです。"
+    },
+    "llmStreamSample": {
+      "title": "ゲージのないエンジンをストリームでサンプリング",
+      "help": "ライブカウンターを公開しない LLM エンジン（Pico）について、15 秒ごとに小さなストリーミング補完を 1 回送信し、そのトークンの時間を計測してデコード tok/s を測定します。パネルではこの値をサンプリング値として表示します。既定はオフです。ユニットでベンチマーク、ショーケース、モデル起動が実行中の間はサンプリングを一時停止します。プリフィルはサンプリングしません。計測できるほど大きなプロンプトは、プローブではなく実際の負荷になってしまうためです。"
+    },
+    "fleetEnergy": {
+      "title": "フリートのエネルギーを表示",
+      "help": "フリートの電力の推定値の推移を表示する概要カードです。フリートのエネルギーの詳細ページはサイドバーからいつでも開けます。"
+    },
+    "llmTokenTotals": {
+      "title": "LLM トークン合計を表示",
+      "help": "モデルごとの累計プロンプト／生成トークンを表示する概要カードです。トークン合計の詳細ページはサイドバーからいつでも開けます。"
+    },
+    "recentActivity": {
+      "title": "最近のアクティビティを表示",
+      "help": "最新のヘルスイベントとカーネルイベントを表示する概要カードです。アクティビティの詳細ページはサイドバーからいつでも開けます。"
+    },
+    "fleetDecode": {
+      "title": "フリートのデコードタイルを表示",
+      "help": "フリート全体の生成 tok/s を表示する概要タイルです。"
+    },
+    "fleetPower": {
+      "title": "フリートの電力タイルを表示",
+      "help": "フリート全体の消費電力を表示する概要タイルです。"
+    },
+    "memoryInUse": {
+      "title": "使用中のメモリタイルを表示",
+      "help": "フリート全体の使用中メモリを表示する概要タイルです。"
+    },
+    "tokens24Hours": {
+      "title": "過去24時間のトークンタイルを表示",
+      "help": "過去24時間に生成されたトークン数（まだトークンが記録されていない場合はオンラインのユニット数）を表示する概要タイルです。"
+    },
+    "fleetExceptions": {
+      "title": "フリートの現在の異常を表示",
+      "help": "オフラインのホスト、GPU スロットル、ディスク、LLM、Tailnet のアラートを表示する概要ストリップです。既定はオフです。"
+    },
+    "benchDebugTraces": {
+      "title": "ベンチマークのデバッグトレースを保存",
+      "help": "プロンプト、HTTP／補完 ID、コンテンツのプレビュー、GPU サンプルをベンチマーク履歴に保存します。既定はオフです。履歴ファイルが大きくなります。"
+    },
+    "apiKeys": {
+      "title": "API キーページ",
+      "help": "LiteLLM の仮想キーを読み取り専用で表示します。データは unix ソケット上のホスト側ブリッジが提供します。既定はオフです。サーバーの環境に SPARKDASH_APIKEYS_BRIDGE_SOCKET と SPARKDASH_APIKEYS_BRIDGE_TOKEN が必要です。README の API Keys セクションを参照してください。"
+    }
+  },
+  "electricityPrice": {
+    "title": "電気料金",
+    "help": "kWh あたりの料金で、フリートのエネルギーページの推定コストに使用します。空欄にするとコストを非表示にします。",
+    "currency": "通貨記号",
+    "mode": "料金体系",
+    "modeFlat": "定額",
+    "modeTou": "時間帯別",
+    "perKwh": "/ kWh",
+    "otherHours": "/ kWh（その他の時間帯）",
+    "touHelp": "期間内の時間帯はその期間の料金、それ以外の時間帯は上記の料金になります。時間はチャートのタイムゾーンに従います。22:00 から 06:00 の期間は日付をまたぎます。",
+    "from": "期間 {{period}} の開始",
+    "to": "期間 {{period}} の終了",
+    "days": "期間 {{period}} の曜日",
+    "daysAll": "毎日",
+    "daysWeekdays": "月–金",
+    "daysWeekends": "土–日",
+    "periodPrice": "期間 {{period}} の kWh あたりの料金",
+    "remove": "期間 {{period}} を削除",
+    "add": "期間を追加",
+    "errorOverlap": "電気料金: 期間 {{period}} は同じ曜日で期間 {{other}} と時間帯が重複しています。",
+    "errorTooMany": "電気料金: 期間は最大 {{max}} 個までです。",
+    "errorInvalid": "電気料金の期間 {{period}} には、異なる開始時刻と終了時刻、および 0 以上の料金が必要です。"
+  },
+  "alertNotifications": {
+    "title": "アラート通知",
+    "help": "ヘルスチェックの検出事項と概要の異常が一定時間続いたとき、および解消したときに、ntfy、Discord、Slack、Gotify、または Webhook に送信します。既定はオフです。",
+    "on": "オン",
+    "off": "オフ",
+    "configure": "設定…"
+  },
+  "browserAlerts": {
+    "tabBadge": {
+      "title": "タブバッジ",
+      "help": "タブのタイトルに、アクティブなフリートアラート（オフラインのユニット、スロットリング、ストレージ、LLM、ヘルス）の件数を「(2) sparkDash」のように表示し、アイコンに赤（重大）または黄色の点を付けます。「フリートの現在の異常を表示」がオフでもすべてを数えます。このブラウザーのみ対象で、すぐに保存されます。"
+    },
+    "desktop": {
+      "title": "デスクトップ通知",
+      "help": "このページを開いている間、フリートアラートがアクティブになると（タブバッジと同様にすべての種類が対象）通知します。このブラウザーのみ対象で、すぐに保存されます。",
+      "blocked": "このサイトの通知はブロックされています。ブラウザーのサイト設定で許可してから、もう一度オンにしてください。",
+      "refused": "このブラウザーは通知の許可リクエストを拒否しました。",
+      "insecure": "ブラウザーは HTTPS または localhost でのみ通知を許可しますが、このページはプレーン HTTP です。SSH トンネル、Tailscale Serve、HTTPS プロキシを使用するか、アラート通知で ntfy チャンネルを使用してください。",
+      "unsupported": "このブラウザーはデスクトップ通知に対応していません。",
+      "withdrawn": "ブラウザーで許可が取り消されました。再度許可されるまで何も表示されません。"
+    }
+  },
+  "accessToken": {
+    "title": "アクセストークン",
+    "help": "このブラウザーが保持するサーバートークンのコピーで、すでにトークンを必要としているサーバーに送信されます。ここから保護を有効にすることはできません。ホストの .env に SPARKDASH_TOKEN を設定してコンテナーを再作成してください。このブラウザーにのみ保存されます。",
+    "set": "設定済み",
+    "notSet": "未設定",
+    "change": "変更",
+    "add": "トークンを追加",
+    "clear": "消去"
+  },
+  "about": {
+    "version": "sparkDash v{{version}}",
+    "github": "GitHub MiaAI-Lab"
+  },
+  "errors": {
+    "healthTempsRange": "GPU 温度のしきい値は {{min}} から {{max}} °C の数値である必要があります。",
+    "healthTempsOrder": "警告温度は重大温度より低くする必要があります。",
+    "invalidTimeZone": "「{{timeZone}}」は既知のタイムゾーンではありません（例: Europe/Paris）。ブラウザーに従う場合はフィールドを空欄にしてください。",
+    "invalidMqttUrl": "「{{url}}」はブローカー URL ではありません。mqtt://host:1883（または mqtts://、ws://、wss://）を使用するか、フィールドを空欄にしてください。",
+    "mqttCredentials": "ブローカー URL からユーザー名とパスワードを削除してください。ユーザー名は「MQTT ユーザー名」に、パスワードは環境変数 SPARKDASH_MQTT_PASSWORD に設定してください。"
+  },
+  "mqtt": {
+    "publishing": {
+      "title": "MQTT パブリッシュ",
+      "help": "アクティビティフィードのイベントと各ユニットの読み取り値を、変化に応じて MQTT ブローカー（Home Assistant、Node-RED など）にパブリッシュします。既定はオフです。トピックの一覧は README の MQTT セクションを参照してください。"
+    },
+    "url": {
+      "title": "MQTT ブローカー URL",
+      "help": "mqtt://host:1883、TLS の場合は mqtts://、WebSocket ブローカーの場合は ws(s):// を使用します。パスワードは環境変数 SPARKDASH_MQTT_PASSWORD から読み取られ、settings.json には保存されません。"
+    },
+    "username": {
+      "title": "MQTT ユーザー名",
+      "help": "匿名でのパブリッシュを許可するブローカーの場合は空欄にしてください。",
+      "placeholder": "空欄"
+    },
+    "prefix": {
+      "title": "MQTT トピックのプレフィックス",
+      "help": "パブリッシュするすべてのトピックのルートです: PREFIX/events、PREFIX/status/…、PREFIX/metrics/…"
+    },
+    "discovery": {
+      "title": "Home Assistant ディスカバリー",
+      "help": "retained のディスカバリー設定をパブリッシュし、Home Assistant がユニットごとにデバイスとセンサーを自動作成できるようにします。上記の MQTT パブリッシュが必要です。"
+    },
+    "discoveryPrefix": {
+      "title": "ディスカバリーのプレフィックス",
+      "help": "Home Assistant の MQTT 統合のディスカバリープレフィックス（既定は homeassistant）と一致させる必要があります。"
+    }
+  },
+  "gpuClock": {
+    "title": "GPU クロック上限",
+    "help": "すべての Spark の GPU グラフィッククロックを一括で制限します（nvidia-smi -lgc）。目的の状態（フルキャパシティまたは 1800–2400 MHz）を選び、保存で適用します。オフラインまたは GPU のないユニットはスキップされ、報告されます。",
+    "reading": "フリートを読み取り中…",
+    "unknown": "現在クロックを報告しているユニットはありません。設定を開き直して再試行してください。",
+    "nowMixed": "現在: 混在 — {{caps}}{{unreadable}}",
+    "nowFull_one": "現在: {{count}} 台のユニットでフルキャパシティ{{unreadable}}",
+    "nowFull_other": "現在: {{count}} 台のユニットでフルキャパシティ{{unreadable}}",
+    "nowCapped_one": "現在: {{count}} 台のユニットで {{mhz}} MHz に制限{{unreadable}}",
+    "nowCapped_other": "現在: {{count}} 台のユニットで {{mhz}} MHz に制限{{unreadable}}",
+    "unreadable": "、{{count}} 台読み取り不可",
+    "states": "GPU クロック上限の状態",
+    "fullCapacity": "フルキャパシティ",
+    "fullCapacityState": "フルキャパシティ",
+    "frequency": "{{mhz}} MHz",
+    "keepAfterReboot": "再起動後も保持 — 選択した状態に加え、各ユニットに起動フックをインストールします",
+    "persistenceUnavailable": "ここでは利用できません。これらのユニットには上限に使える起動フックがありません（起動サービス用の root シェルも、@reboot ジョブ用の実行中の cron サービスもありません）。上限は次回の再起動まで有効です。",
+    "pending": "まだ適用されていません。保存を押すとすべてのユニットが変更されます。",
+    "applying": "適用中…",
+    "requestFailed": "GPU クロックのリクエストに失敗しました",
+    "skipped": "、{{count}} 台スキップ",
+    "skippedReason": "{{id}}: スキップ — {{reason}}",
+    "retryWithoutPersistence": "「再起動後も保持」のチェックを外すと、次回の再起動までの制限になります。",
+    "keptCron": " — 各ユニットの @reboot cron ジョブで保持",
+    "keptMixed": " — 再起動後も保持（ユニットごとに起動サービスまたは @reboot ジョブ）",
+    "kept": " — 再起動後も保持",
+    "incomplete": "要求された変更を完了したユニットはありません。一部の変更は適用された可能性があります{{skipped}}",
+    "nothingUnlocked": "変更なし — {{total}} 台中 0 台のロックを解除{{skipped}}",
+    "nothingCapped": "変更なし — {{total}} 台中 0 台を制限{{skipped}}",
+    "resultFull": "フルキャパシティ — {{total}} 台中 {{count}} 台{{skipped}}{{persistence}}",
+    "resultCapped": "{{mhz}} MHz に制限 — {{total}} 台中 {{count}} 台{{skipped}}{{persistence}}"
+  }
+}

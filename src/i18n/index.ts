@@ -34,14 +34,32 @@ import enApiKeys from "../locales/en/apiKeys.json";
 import zhApiKeys from "../locales/zh-CN/apiKeys.json";
 import enStorage from "../locales/en/storage.json";
 import zhStorage from "../locales/zh-CN/storage.json";
+import jaSettings from "../locales/ja/settings.json";
+import jaLanguage from "../locales/ja/language.json";
+import jaShell from "../locales/ja/shell.json";
+import jaOverview from "../locales/ja/overview.json";
+import jaSpark from "../locales/ja/spark.json";
+import jaActivity from "../locales/ja/activity.json";
+import jaStatistics from "../locales/ja/statistics.json";
+import jaDevices from "../locales/ja/devices.json";
+import jaHardware from "../locales/ja/hardware.json";
+import jaShareCards from "../locales/ja/shareCards.json";
+import jaToolMessages from "../locales/ja/toolMessages.json";
+import jaTooleval from "../locales/ja/tooleval.json";
+import jaBenchmarks from "../locales/ja/benchmarks.json";
+import jaShowcase from "../locales/ja/showcase.json";
+import jaApiKeys from "../locales/ja/apiKeys.json";
+import jaTraining from "../locales/ja/training.json";
+import jaStorage from "../locales/ja/storage.json";
 
-export type Locale = "en" | "zh-CN";
+export type Locale = "en" | "zh-CN" | "ja";
 export const LOCALE_STORAGE_KEY = "sparkdash-locale";
 
 export function normalizeLocale(value: string | null | undefined): Locale | null {
   if (!value) return null;
   const tag = value.toLowerCase().replace(/_/g, "-");
   if (tag === "en" || tag.startsWith("en-")) return "en";
+  if (tag === "ja" || tag.startsWith("ja-")) return "ja";
   if (tag === "zh" || tag === "zh-cn" || tag === "zh-sg" || tag === "zh-my" || tag === "zh-hans" || tag.startsWith("zh-hans-")) return "zh-CN";
   return null;
 }
@@ -61,10 +79,11 @@ void i18n.use(initReactI18next).init({
   resources: {
     en: { settings: enSettings, language: enLanguage, shell: enShell, overview: enOverview, spark: enSpark, activity: enActivity, statistics: enStatistics, devices: enDevices, hardware: enHardware, shareCards: enShareCards, toolMessages: enToolMessages, tooleval: enTooleval, benchmarks: enBenchmarks, showcase: enShowcase, apiKeys: enApiKeys, training: enTraining, storage: enStorage },
     "zh-CN": { settings: zhSettings, language: zhLanguage, shell: zhShell, overview: zhOverview, spark: zhSpark, activity: zhActivity, statistics: zhStatistics, devices: zhDevices, hardware: zhHardware, shareCards: zhShareCards, toolMessages: zhToolMessages, tooleval: zhTooleval, benchmarks: zhBenchmarks, showcase: zhShowcase, apiKeys: zhApiKeys, training: zhTraining, storage: zhStorage },
+    ja: { settings: jaSettings, language: jaLanguage, shell: jaShell, overview: jaOverview, spark: jaSpark, activity: jaActivity, statistics: jaStatistics, devices: jaDevices, hardware: jaHardware, shareCards: jaShareCards, toolMessages: jaToolMessages, tooleval: jaTooleval, benchmarks: jaBenchmarks, showcase: jaShowcase, apiKeys: jaApiKeys, training: jaTraining, storage: jaStorage },
   },
   lng: detectLocale(),
   fallbackLng: "en",
-  supportedLngs: ["en", "zh-CN"],
+  supportedLngs: ["en", "zh-CN", "ja"],
   load: "currentOnly",
   defaultNS: "settings",
   ns: ["settings", "language", "shell", "overview", "spark", "activity", "statistics", "devices", "hardware", "shareCards", "toolMessages", "tooleval", "benchmarks", "showcase", "apiKeys", "training", "storage"],

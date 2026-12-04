@@ -282,7 +282,9 @@
     "nothingMore": "无需进一步确认。",
     "readStillDelete": "我已阅读上述内容，仍要删除{{target}}。",
     "typePhrase": "输入 {{phrase}} 仍要删除{{target}}",
-    "confirmPhrase": "delete anyway"
+    "confirmPhrase": "delete anyway",
+    "quietOtherWord": "其他",
+    "quietElseWord": "另外"
   },
   "recovery": {
     "title": "需要处理",
@@ -482,7 +484,9 @@
     "days_one": "{{count}} 天",
     "days_other": "{{count}} 天",
     "builtKept_one": "保留 {{count}} 个本机镜像",
-    "builtKept_other": "保留 {{count}} 个本机镜像"
+    "builtKept_other": "保留 {{count}} 个本机镜像",
+    "itemImage": "镜像",
+    "itemContainer": "容器"
   },
   "removeImages": {
     "badPassword": "sudo 密码未被接受。请检查后重试。",

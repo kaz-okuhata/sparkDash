@@ -156,7 +156,7 @@ export function DeleteAdviceBlock({ advice, sparkName, many, disabled, onSubmit 
           </ul>
           {quiet > 0 && (flagged.length > 0 || shared.length > 0) ? (
             <p className="st-advice__muted">
-              {t("advice.quiet", { count: quiet, other: flagged.length > 0 ? "other " : "", else: shared.length > 0 ? "else " : "" })}
+              {t("advice.quiet", { count: quiet, other: flagged.length > 0 ? t("advice.quietOtherWord") : "", else: shared.length > 0 ? t("advice.quietElseWord") : "" })}
             </p>
           ) : null}
         </>

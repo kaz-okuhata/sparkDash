@@ -1,0 +1,50 @@
+{
+  "title": "API キー",
+  "subtitle": "ホスト側ブリッジ経由で取得した LiteLLM 仮想キー（読み取り専用）です。",
+  "refresh": "更新",
+  "refreshing": "更新中…",
+  "status": {
+    "bridge": "ブリッジ {{state}}",
+    "upstream": "LiteLLM {{state}}",
+    "retrying": "{{seconds}} s 後に再試行"
+  },
+  "errors": {
+    "keys": "キーを読み込めませんでした: {{error}}",
+    "key": "キーを読み込めませんでした: {{error}}"
+  },
+  "keys": {
+    "title": "キー（{{count}}）",
+    "empty": "ブリッジからキーが報告されていません。"
+  },
+  "table": {
+    "key": "キー",
+    "state": "状態",
+    "spend": "支出",
+    "budget": "予算",
+    "rpm": "RPM",
+    "tpm": "TPM",
+    "expires": "有効期限",
+    "lastActive": "最終アクティブ"
+  },
+  "detail": {
+    "spend": "支出",
+    "budget": "予算",
+    "budgetResets": "予算リセット",
+    "parallelRequests": "並列リクエスト数",
+    "created": "作成日時",
+    "models": "モデル",
+    "spendUnknown": "支出は{{unknown}}です。ブリッジがこのキーの支出を報告していません。"
+  },
+  "states": {
+    "ok": "正常",
+    "down": "ダウン",
+    "unconfigured": "未設定",
+    "unknown": "不明",
+    "active": "有効",
+    "blocked": "ブロック中",
+    "expired": "期限切れ"
+  },
+  "unknown": "不明",
+  "unlimited": "上限なし",
+  "all": "すべて"
+}
